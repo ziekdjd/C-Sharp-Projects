@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace CalculatorApp.Properties
+namespace Purchased_Discount.Properties
 {
 
 

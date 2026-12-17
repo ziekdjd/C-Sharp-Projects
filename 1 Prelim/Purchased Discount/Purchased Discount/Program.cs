@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace CalculatorApp
+namespace Purchased_Discount
 {
     internal static class Program
     {
@@ -16,7 +16,7 @@ namespace CalculatorApp
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new CalculatorApp());
+            Application.Run(new Form1());
         }
     }
 }

@@ -128,6 +128,7 @@
             this.txtIfElse.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtIfElse.BackColor = System.Drawing.SystemColors.Info;
             this.txtIfElse.Location = new System.Drawing.Point(50, 114);
             this.txtIfElse.Name = "txtIfElse";
             this.txtIfElse.Size = new System.Drawing.Size(100, 22);
@@ -138,6 +139,7 @@
             this.txtIf.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtIf.BackColor = System.Drawing.SystemColors.HotTrack;
             this.txtIf.Location = new System.Drawing.Point(50, 114);
             this.txtIf.Name = "txtIf";
             this.txtIf.Size = new System.Drawing.Size(100, 22);
@@ -148,6 +150,7 @@
             this.txtIfElseIf.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtIfElseIf.BackColor = System.Drawing.SystemColors.ScrollBar;
             this.txtIfElseIf.Location = new System.Drawing.Point(50, 114);
             this.txtIfElseIf.Name = "txtIfElseIf";
             this.txtIfElseIf.Size = new System.Drawing.Size(100, 22);

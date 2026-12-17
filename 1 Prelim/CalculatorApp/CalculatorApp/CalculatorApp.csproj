@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{6411B6FB-FC6C-4334-82C1-6B4941B80C63}</ProjectGuid>
+    <ProjectGuid>{FF308030-4765-443A-B022-9479B7AD5B9A}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>CalculatorApp</RootNamespace>
     <AssemblyName>CalculatorApp</AssemblyName>
